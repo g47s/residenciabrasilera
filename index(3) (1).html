@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Residencia Brasilera | Residencia y radicación para argentinos</title>
+<meta name="description" content="Asesoramiento integral para argentinos que quieren residir y trabajar en Brasil: residencia, documentación, CPF, CNH y CTPS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --walnut:#1b110b;
+  --walnut-2:#241710;
+  --parchment:#f4efe6;
+  --muted:#cfc5b4;
+  --brass:#c59b43;
+  --brass-soft:rgba(197,155,67,.28);
+  --photo-library:url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=80");
+  --photo-desk:url("https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&q=80");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--walnut);
+  color:var(--parchment);
+  font-family:"Inter",system-ui,-apple-system,sans-serif;
+  font-size:17px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+h1,h2,h3{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-weight:600;
+  line-height:1.12;
+  letter-spacing:.01em;
+}
+
+/* Encabezado */
+header.top{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(22,14,9,.92);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--brass-soft);
+  padding:20px 0;
+}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center}
+.brand{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:1.45rem;
+  font-weight:700;
+  color:var(--parchment);
+  text-decoration:none;
+}
+header.top a.cta-link{
+  color:var(--brass);
+  text-decoration:none;
+  font-size:.95rem;
+  font-weight:500;
+  border-bottom:1px solid transparent;
+  padding-bottom:2px;
+}
+header.top a.cta-link:hover{border-bottom-color:var(--brass)}
+
+/* Portada con biblioteca y escritorio de nogal */
+.hero{
+  position:relative;
+  min-height:86vh;
+  display:flex;
+  align-items:center;
+  padding:110px 0;
+  background-color:#160d08;
+  background-image:
+    linear-gradient(to bottom, rgba(18,11,7,.76), rgba(18,11,7,.88)),
+    var(--photo-library);
+  background-size:cover;
+  background-position:center;
+  border-bottom:1px solid var(--brass-soft);
+}
+.hero-desk-strip{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:140px;
+  background-image:
+    linear-gradient(to bottom, rgba(27,17,11,.92), rgba(20,12,7,.72)),
+    var(--photo-desk);
+  background-size:cover;
+  background-position:center 78%;
+  border-top:1px solid var(--brass-soft);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;max-width:760px;text-align:center}
+.rule{width:64px;height:1px;background:var(--brass);margin:0 auto 26px}
+.hero h1{font-size:clamp(2.5rem,6.5vw,4.4rem);font-weight:700;color:var(--parchment)}
+.hero p{
+  max-width:34rem;
+  margin:22px auto 38px;
+  color:var(--muted);
+  font-size:1.1rem;
+}
+
+/* Botón clásico sobrio */
+.btn{
+  display:inline-block;
+  background:var(--brass);
+  color:#191009;
+  padding:15px 34px;
+  text-decoration:none;
+  font-weight:500;
+  font-size:.98rem;
+  letter-spacing:.03em;
+  border:1px solid var(--brass);
+}
+.btn:hover{background:#d4ac54;border-color:#d4ac54}
+
+/* Secciones */
+section{padding:88px 0}
+section.alt{
+  background:var(--walnut-2);
+  border-top:1px solid var(--brass-soft);
+  border-bottom:1px solid var(--brass-soft);
+}
+h2{font-size:clamp(1.9rem,4vw,2.75rem);text-align:center;margin-bottom:48px;color:var(--parchment)}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:36px}
+.card{
+  background:rgba(16,10,6,.55);
+  border:1px solid var(--brass-soft);
+  padding:28px 26px;
+}
+.card h3{font-size:1.65rem;color:var(--brass);margin-bottom:12px}
+.card p{color:var(--muted);font-size:.97rem}
+
+.inst{text-align:center;max-width:700px;margin:0 auto}
+.inst h3{font-size:1.85rem;color:var(--brass);margin-bottom:14px}
+.inst p{color:var(--muted);font-size:1.03rem}
+.counsel{
+  margin-top:28px;
+  padding-top:24px;
+  border-top:1px solid var(--brass-soft);
+}
+.counsel-name{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:1.6rem;
+  font-weight:700;
+  color:var(--parchment);
+  margin-bottom:4px;
+}
+.counsel-role{
+  color:var(--brass);
+  font-size:.95rem;
+  font-weight:500;
+  letter-spacing:.02em;
+}
+.counsel-reg{
+  color:var(--muted);
+  font-size:.92rem;
+  margin-top:4px;
+}
+
+.contact{text-align:center}
+.contact p{color:var(--muted);margin:-22px auto 32px;max-width:30rem}
+
+footer{
+  background:#120b07;
+  padding:30px 0;
+  text-align:center;
+  font-size:.85rem;
+  color:var(--muted);
+  border-top:1px solid var(--brass-soft);
+}
+footer p + p{margin-top:6px;color:rgba(207,197,180,.78)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Residencia Brasilera</a>
+    <a class="cta-link" href="#contacto">Consulta directa</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="rule"></div>
+      <h1>Residí sin problemas y trabajá en Brasil</h1>
+      <p>Residencia, documentación y radicación integral para argentinos que proyectan su carrera y su vida en Brasil.</p>
+      <a class="btn" href="#contacto">Solicitar una consulta</a>
+    </div>
+    <div class="hero-desk-strip" aria-hidden="true"></div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Cómo te acompañamos</h2>
+      <div class="cols">
+        <div class="card">
+          <h3>Residencia</h3>
+          <p>Gestión completa de tu residencia en Brasil con la documentación correcta desde el primer día.</p>
+        </div>
+        <div class="card">
+          <h3>Documentación</h3>
+          <p>Antecedentes penales, apostillas y traducciones públicas, presentados en tiempo y forma.</p>
+        </div>
+        <div class="card">
+          <h3>Radicación</h3>
+          <p>CPF, CNH (registro de conducir) y registro laboral, la CTPS (carteira assinada), para trabajar en regla.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap inst">
+      <h2>Respaldo operativo</h2>
+      <h3>Coordinación en Argentina y Brasil</h3>
+      <p>Nuestro equipo articula cada instancia del trámite en origen y en destino para evitar demoras, rechazos documentales y viajes innecesarios, acompañando cada caso hasta su resolución efectiva.</p>
+      <div class="counsel">
+        <div class="counsel-name">Gabriel H. Reolfi</div>
+        <div class="counsel-role">Abogado · Magíster en Derecho Administrativo</div>
+        <div class="counsel-reg">Tomo 84 Folio 365 · CPACF</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt contact" id="contacto">
+    <div class="wrap">
+      <h2>Hablemos de tu caso</h2>
+      <p>Contanos tu situación y un integrante de nuestro equipo te responde a la brevedad.</p>
+      <a class="btn" href="https://wa.me/5493487361342?text=Hola%2C%20quiero%20consultar%20por%20residencia%20y%20radicaci%C3%B3n%20en%20Brasil" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© residenciabrasilera.com · Consultoría en Residencia y Radicación</p>
+    <p>Gabriel H. Reolfi · Abogado · Magíster en Derecho Administrativo · Tomo 84 Folio 365 · CPACF</p>
+  </div>
+</footer>
+</body>
+</html>
